@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Rainfall Data Visualizer - Day 22</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header>
+  <h1>Rainfall Data Visualizer</h1>
+  <p>Explore historical monthly rainfall patterns across Africa</p>
+</header>
+
+<main>
+  <section class="controls">
+    <label for="regionSelect">Select Region:</label>
+    <select id="regionSelect">
+      <option value="KEN">Kenya (Nairobi)</option>
+      <option value="UGA">Uganda (Kampala)</option>
+      <option value="TZA">Tanzania (Dodoma)</option>
+      <option value="NGA">Nigeria (Abuja)</option>
+      <option value="GHA">Ghana (Accra)</option>
+      <option value="ZAF">South Africa (Pretoria)</option>
+      <option value="ETH">Ethiopia (Addis Ababa)</option>
+    </select>
+    <button onclick="loadRainfall()">Load Data</button>
+  </section>
+
+  <section class="chart-container">
+    <canvas id="rainChart" width="800" height="400"></canvas>
+  </section>
+
+  <section id="summary" class="summary"></section>
+</main>
+
+<footer>
+  <p>Day 22 of 90 – Powered by NASA Open Climate Data</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -17,6 +17,10 @@ A lightweight web application that pulls real satellite-based rainfall data from
 
 ---
 
+## Resources
+- [Demo: ](https://moseschirusha.github.io/day_22_rainfall_data_visualizer)
+- [Medium article: ](https://moseschirusha.medium.com/how-satellite-data-is-helping-african-farmers-decide-when-to-plant-a-simple-web-tool-built-in-24-ea5ee9700626)
+
 ## Tech Stack
 
 - HTML  
